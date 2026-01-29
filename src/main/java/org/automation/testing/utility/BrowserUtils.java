@@ -10,7 +10,11 @@ import java.time.Duration;
  * Utility class for browser operations
  */
 public class BrowserUtils {
-    private static final Duration WAIT = Duration.ofSeconds(7);
+    private static final Duration WAIT = Duration.ofSeconds(5);
+
+    public static void waitForElementVisible(WebDriver driver, By locator) {
+        new WebDriverWait(driver, WAIT).until(ExpectedConditions.visibilityOfElementLocated(locator));
+    }
 
     public static void switchToWindowByTitle(WebDriver driver, String titleContains) {
         for (String window : driver.getWindowHandles()) {
@@ -20,7 +24,5 @@ public class BrowserUtils {
         }
     }
 
-    public static void waitForElementVisible(WebDriver driver, By locator) {
-        new WebDriverWait(driver, WAIT).until(ExpectedConditions.visibilityOfElementLocated(locator));
-    }
+    
 }

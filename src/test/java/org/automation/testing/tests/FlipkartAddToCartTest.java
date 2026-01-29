@@ -33,13 +33,8 @@ public class FlipkartAddToCartTest extends BaseTest {
         setUp();
         driver = getDriver();
     }
-    
 
-
-
-    
-
-    private int[] addProductToCart(String searchTerm, int productIndex, String windowTitle, boolean isFirstSearch) {
+    private int[] addProductToCart(String searchTerm, String windowTitle, boolean isFirstSearch) {
         if (isFirstSearch) {
             homePage.searchProduct(searchTerm);
         } else {
@@ -47,12 +42,11 @@ public class FlipkartAddToCartTest extends BaseTest {
             homePage.clearAndSearchProduct(searchTerm);
         }
 
-        // REMOVED: Thread.sleep(3000) and Thread.sleep(1500)
-        // Use only explicit wait for results to appear (faster and deterministic)
+        // Wait for search results to appear
         BrowserUtils.waitForElementVisible(driver, RESULTS_LOCATOR);
 
-        // Click the requested product index (method already waits for clickability)
-        searchResultsPage.clickProductByIndex(productIndex);
+        // Click the first product from search results
+        searchResultsPage.clickFirstProduct();
 
         // Switch to the product window/tab
         BrowserUtils.switchToWindowByTitle(driver, windowTitle);
@@ -60,7 +54,8 @@ public class FlipkartAddToCartTest extends BaseTest {
         int price = productPage.getProductPrice();
         int additional = productPage.getAdditionalPrice();
 
-        // Add to cart (now includes a post-click wait for cart readiness in ProductPage)
+        // Add to cart (now includes a post-click wait for cart readiness in
+        // ProductPage)
         productPage.addToCart();
 
         System.out.println(searchTerm + " Price: Rs" + price);
@@ -75,12 +70,8 @@ public class FlipkartAddToCartTest extends BaseTest {
         driver.switchTo().window(originalWindow);
         driver.navigate().to(ConfigReader.getURL());
         new WebDriverWait(driver, Duration.ofSeconds(12))
-            .until(ExpectedConditions.presenceOfElementLocated(By.name("q")));
-        try {
-            Thread.sleep(2000);
-        } catch (InterruptedException e) {
-            Thread.currentThread().interrupt();
-        }
+                .until(ExpectedConditions.presenceOfElementLocated(By.name("q")));
+
         BrowserUtils.waitForElementVisible(driver, By.xpath("//*[@name=\"q\"]"));
     }
 
@@ -95,21 +86,20 @@ public class FlipkartAddToCartTest extends BaseTest {
         productPage = new ProductPage(driver);
 
         // Search and add products
-        System.out.println(">>> Searching for Samsung S24 Ultra...");
+        System.out.println(">>> Searching for Samsung S25 ...");
         int[] samsung = addProductToCart(
-                "samsung s24 ultra",
-                0,
-                "Samsung Galaxy S24 5G (256 GB Storage, 8 GB RAM) Online at Best Price On Flipkart.com",
+                "samsung s25 ultra",
+                "Samsung Galaxy S25 5G (256 GB Storage, 8 GB RAM) Online at Best Price On Flipkart.com",
                 true);
 
         System.out.println(">>> Searching for apple 17...");
-        int[] iphone = addProductToCart("apple 17", 0, "apple 17", false);
+        int[] iphone = addProductToCart("apple 17", "apple 17", false);
 
         System.out.println(">>> Searching for OnePlus Nord...");
-        int[] oneplus = addProductToCart("oneplus nord", 1, "oneplus nord", false);
+        int[] oneplus = addProductToCart("oneplus nord", "oneplus nord", false);
 
         System.out.println(">>> Searching for hp i7 13th generation...");
-        int[] hp = addProductToCart("hp i7 13th generation", 0, "hp i7 13th generation", false);
+        int[] hp = addProductToCart("hp i7 13th generation", "hp i7 13th generation", false);
 
         // Validate totals
         int samsungTotal = samsung[0] + samsung[1];
@@ -127,8 +117,8 @@ public class FlipkartAddToCartTest extends BaseTest {
 
         int cartTotal = productPage.getCartFinalPrice();
         System.out.println(" Cart Total: Rs" + cartTotal);
-        System.out.println(cartTotal == finalPrice ? "PASS: Cart total matches!" 
-                                                   : " FAIL: Cart total mismatch! Expected: Rs" + finalPrice);
+        System.out.println(cartTotal == finalPrice ? "PASS: Cart total matches!"
+                : " FAIL: Cart total mismatch! Expected: Rs" + finalPrice);
         System.out.println("\nTest completed successfully!");
     }
 

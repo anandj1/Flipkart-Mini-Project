@@ -39,9 +39,12 @@ public class ProductPage {
                     .until(ExpectedConditions.elementToBeClickable(ADD_TO_CART_BY));
             driver.findElement(ADD_TO_CART_BY).click();
 
-            // NEW: wait for cart UI to be ready (deterministic readiness instead of blind wait)
-            new WebDriverWait(driver, Duration.ofSeconds(35))
+            // Wait for cart UI to be ready (deterministic readiness instead of blind wait)
+            new WebDriverWait(driver, Duration.ofSeconds(20))
                     .until(ExpectedConditions.visibilityOfElementLocated(CART_TOTAL_LOCATOR));
+
+            // Wait at least 5 seconds for the add to cart page to fully load
+            Thread.sleep(3000);
 
         } catch (Exception e) {
             // Silent fail - cart may already be added

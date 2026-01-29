@@ -17,19 +17,8 @@ public class SearchResultsPage {
         this.driver = driver;
     }
 
-    public void clickProductByIndex(int index) {
-        clickWithRetry(By.xpath("(.//*[@class=\"RG5Slk\"])[" + (index + 1) + "]"));
-    }
-
-    private void clickWithRetry(By locator) {
-        for (int i = 0; i < 3; i++) {
-            try {
-                new WebDriverWait(driver, WAIT).until(ExpectedConditions.elementToBeClickable(locator)).click();
-                return;
-            } catch (org.openqa.selenium.StaleElementReferenceException e) {
-                if (i == 2)
-                    throw e;
-            }
-        }
+    public void clickFirstProduct() {
+        new WebDriverWait(driver, WAIT)
+                .until(ExpectedConditions.elementToBeClickable(By.xpath("(.//*[@class=\"RG5Slk\"])[1]"))).click();
     }
 }
