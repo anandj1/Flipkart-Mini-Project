@@ -17,10 +17,7 @@ public class BaseTest {
     public void setUp() {
         ChromeOptions options = new ChromeOptions();
         // Disable popup notifications and improve stability
-        options.addArguments("--disable-blink-features=AutomationControlled");
-        options.setExperimentalOption("excludeSwitches", new String[] { "enable-automation" });
-        options.setExperimentalOption("useAutomationExtension", false);
-
+        
         driver = new ChromeDriver(options);
 
         driver.manage().window().maximize();

@@ -21,4 +21,22 @@ public class SearchResultsPage {
         new WebDriverWait(driver, WAIT)
                 .until(ExpectedConditions.elementToBeClickable(By.xpath("(.//*[@class=\"RG5Slk\"])[1]"))).click();
     }
+
+    /**
+     * Extracts the price of the first product from search results.
+     * Locator provided: (//*[@class="hZ3P6w DeU9vF"])[1]
+     * Returns 0 if price cannot be determined within the short timeout.
+     */
+    public int getFirstProductPriceFromResults() {
+        try {
+            String priceText = new WebDriverWait(driver, WAIT)
+                    .until(ExpectedConditions
+                            .visibilityOfElementLocated(By.xpath("(//*[@class=\"hZ3P6w DeU9vF\"])[1]")))
+                    .getText();
+            String digits = priceText.replaceAll("[^0-9]", "");
+            return digits.isEmpty() ? 0 : Integer.parseInt(digits);
+        } catch (Exception e) {
+            return 0;
+        }
+    }
 }
