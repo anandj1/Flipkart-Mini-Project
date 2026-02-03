@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [All Test Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="C:/Users/2464324/OneDrive - Cognizant/Desktop/Flipkart(failed)">
+    <classes>
+      <class name="org.automation.testing.tests.flipkart.product.TC_002_ProductDetailsTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="testViewSamsungProductDetails"/>
+          <include name="tearDown"/>
+          <include name="testViewAppleProductDetails"/>
+          <include name="testViewOnePlusProductDetails"/>
+          <include name="testViewHPLaptopProductDetails"/>
+        </methods>
+      </class> <!-- org.automation.testing.tests.flipkart.product.TC_002_ProductDetailsTest -->
+      <class name="org.automation.testing.tests.flipkart.search.TC_001_SearchProductTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="testNavigateToFlipkart"/>
+          <include name="testSearchHPLaptop"/>
+          <include name="testSearchOnePlusNord"/>
+          <include name="tearDown"/>
+          <include name="testSearchSamsungS25"/>
+          <include name="testSearchAppleIphone"/>
+        </methods>
+      </class> <!-- org.automation.testing.tests.flipkart.search.TC_001_SearchProductTest -->
+    </classes>
+  </test> <!-- C:/Users/2464324/OneDrive - Cognizant/Desktop/Flipkart(failed) -->
+</suite> <!-- Failed suite [All Test Suite] -->

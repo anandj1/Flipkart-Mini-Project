@@ -5,26 +5,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="58e16efc-0a63-4868-bf6c-92b376c55c3a" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/TestData/TestData.xlsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/config.properties" beforeDir="false" afterPath="$PROJECT_DIR$/config.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/elements.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/automation/testing/CommonMethods.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/automation/testing/baseclass/BaseClass.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/automation/testing/exceldata/ExcelDataGenerator.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/automation/testing/pages/AdminPage.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/automation/testing/pages/AdminPg.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/automation/testing/pages/LoginPage.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/automation/testing/pages/Lpage.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/automation/testing/utility/Utility.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/org/automation/testing/tests/TC_001_AdminTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/org/automation/testing/tests/TC_001_Test.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/org/automation/testing/tests/TC_001_Validate_Login_Functionality.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/org/automation/testing/tests/TC_002_Validate_Admin_Search.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/automation/testing/baseclass/BaseTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/automation/testing/baseclass/BaseTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/automation/testing/utility/BrowserUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/automation/testing/utility/BrowserUtils.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/org/automation/testing/tests/flipkart/cart/TC_003_AddToCartTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/org/automation/testing/tests/flipkart/cart/TC_004_CartTotalValidationTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/org/automation/testing/tests/flipkart/cart/TC_003_CartTotalValidationTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/org/automation/testing/tests/flipkart/product/TC_002_ProductDetailsTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/org/automation/testing/tests/flipkart/product/TC_002_ProductDetailsTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/org/automation/testing/tests/flipkart/search/TC_001_SearchProductTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/org/automation/testing/tests/flipkart/search/TC_001_SearchProductTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/testng-complete.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/testng.xml" beforeDir="false" afterPath="$PROJECT_DIR$/testng.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -61,27 +51,52 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;TestNG.TC_001_AdminTest.adminTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.TC_001_AdminTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.TC_001_Test.test1.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.TC_001_Validate_Login_Functionality.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.TC_001_Validate_Login_Functionality.tc_001_Login_Functionality.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.TC_001_Validate_Login_Functionality.test1.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.TC_002_Validate_Admin_Search.admin_Search.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.TC_002_Validate_Admin_Search.executor&quot;: &quot;Run&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/2464324/Downloads/DataDrivenAutomation 1/DataDrivenAutomation&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "TestNG.C:/Users/2464324/OneDrive - Cognizant/Desktop/Flipkart/testng.xml.executor": "Run",
+    "TestNG.C:\\Users\\2464324\\OneDrive - Cognizant\\Desktop\\Flipkart\\testng.xml.executor": "Run",
+    "TestNG.TC_001_AdminTest.adminTest.executor": "Run",
+    "TestNG.TC_001_AdminTest.executor": "Run",
+    "TestNG.TC_001_SearchProductTest.executor": "Run",
+    "TestNG.TC_001_Test.test1.executor": "Run",
+    "TestNG.TC_001_Validate_Login_Functionality.executor": "Run",
+    "TestNG.TC_001_Validate_Login_Functionality.tc_001_Login_Functionality.executor": "Run",
+    "TestNG.TC_001_Validate_Login_Functionality.test1.executor": "Run",
+    "TestNG.TC_002_Validate_Admin_Search.admin_Search.executor": "Run",
+    "TestNG.TC_002_Validate_Admin_Search.executor": "Run",
+    "TestNG.TC_003_CartTotalValidationTest.executor": "Run",
+    "TestNG.TC_004_CartTotalValidationTest.executor": "Run",
+    "git-widget-placeholder": "main1",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/2464324/OneDrive - Cognizant/Desktop/Flipkart"
   }
-}</component>
-  <component name="RunManager" selected="TestNG.TC_001_Validate_Login_Functionality.test1">
+}]]></component>
+  <component name="RunManager" selected="TestNG.C:\Users\2464324\OneDrive - Cognizant\Desktop\Flipkart\testng.xml">
+    <configuration name="C:\Users\2464324\OneDrive - Cognizant\Desktop\Flipkart\testng.xml" type="TestNG">
+      <module name="DataDrivenAutomation" />
+      <shortenClasspath name="NONE" />
+      <option name="SUITE_NAME" value="C:\Users\2464324\OneDrive - Cognizant\Desktop\Flipkart\testng.xml" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="" />
+      <option name="METHOD_NAME" value="" />
+      <option name="GROUP_NAME" value="" />
+      <option name="TEST_OBJECT" value="SUITE" />
+      <option name="PARAMETERS" value="" />
+      <option name="OUTPUT_DIRECTORY" value="" />
+      <option name="USE_DEFAULT_REPORTERS" value="true" />
+      <option name="PROPERTIES_FILE" value="" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="TC_001_Validate_Login_Functionality11" type="TestNG" temporary="true" nameIsGenerated="true">
       <module name="DataDrivenAutomation" />
       <extension name="coverage">
@@ -101,16 +116,26 @@
     </configuration>
     <configuration name="TC_001_Validate_Login_Functionality.test1" type="TestNG" temporary="true" nameIsGenerated="true">
       <module name="DataDrivenAutomation" />
+      <shortenClasspath name="NONE" />
+      <useClassPathOnly />
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="org.automation.testing.tests.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
+      <option name="SUITE_NAME" value="" />
       <option name="PACKAGE_NAME" value="org.automation.testing.tests" />
       <option name="MAIN_CLASS_NAME" value="org.automation.testing.tests.TC_001_Validate_Login_Functionality" />
       <option name="METHOD_NAME" value="test1" />
+      <option name="GROUP_NAME" value="" />
       <option name="TEST_OBJECT" value="METHOD" />
+      <option name="PARAMETERS" value="" />
+      <option name="OUTPUT_DIRECTORY" value="" />
+      <option name="TEST_SEARCH_SCOPE">
+        <value defaultName="moduleWithDependencies" />
+      </option>
+      <option name="PROPERTIES_FILE" value="" />
       <properties />
       <listeners />
       <method v="2">
@@ -128,24 +153,6 @@
       <option name="PACKAGE_NAME" value="org.automation.testing.tests" />
       <option name="MAIN_CLASS_NAME" value="org.automation.testing.tests.TC_002_Validate_Admin_Search" />
       <option name="TEST_OBJECT" value="CLASS" />
-      <properties />
-      <listeners />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="TC_002_Validate_Admin_Search11.admin_Search" type="TestNG" temporary="true" nameIsGenerated="true">
-      <module name="DataDrivenAutomation" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="org.automation.testing.tests.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="org.automation.testing.tests" />
-      <option name="MAIN_CLASS_NAME" value="org.automation.testing.tests.TC_002_Validate_Admin_Search11" />
-      <option name="METHOD_NAME" value="admin_Search" />
-      <option name="TEST_OBJECT" value="METHOD" />
       <properties />
       <listeners />
       <method v="2">
@@ -170,13 +177,38 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="TC_003_CartTotalValidationTest" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="DataDrivenAutomation" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.automation.testing.tests.flipkart.cart.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.automation.testing.tests.flipkart.cart" />
+      <option name="MAIN_CLASS_NAME" value="org.automation.testing.tests.flipkart.cart.TC_003_CartTotalValidationTest" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="TestNG.C:\Users\2464324\OneDrive - Cognizant\Desktop\Flipkart\testng.xml" />
+      <item itemvalue="TestNG.TC_001_Validate_Login_Functionality.test1" />
+      <item itemvalue="TestNG.TC_001_Validate_Login_Functionality11" />
+      <item itemvalue="TestNG.TC_002_Validate_Admin_Search" />
+      <item itemvalue="TestNG.TC_002_Validate_Admin_Search.adminTest" />
+      <item itemvalue="TestNG.TC_003_CartTotalValidationTest" />
+    </list>
     <recent_temporary>
       <list>
+        <item itemvalue="TestNG.TC_003_CartTotalValidationTest" />
         <item itemvalue="TestNG.TC_001_Validate_Login_Functionality.test1" />
         <item itemvalue="TestNG.TC_002_Validate_Admin_Search" />
         <item itemvalue="TestNG.TC_001_Validate_Login_Functionality11" />
         <item itemvalue="TestNG.TC_002_Validate_Admin_Search.adminTest" />
-        <item itemvalue="TestNG.TC_002_Validate_Admin_Search11.admin_Search" />
       </list>
     </recent_temporary>
   </component>
