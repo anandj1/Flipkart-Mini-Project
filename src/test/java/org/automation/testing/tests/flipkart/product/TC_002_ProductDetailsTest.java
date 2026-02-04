@@ -10,18 +10,12 @@ import org.openqa.selenium.By;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
-/**
- * Test Case TC_002: Product Details Functionality
- * 
- * Description: Tests the ability to view product details and prices
- *
- */
+
 public class TC_002_ProductDetailsTest extends BaseTest {
     private FlipkartHomePage homePage;
     private SearchResultsPage searchResultsPage;
     private ProductPage productPage;
     private String originalWindow;
-    private static final By RESULTS_LOCATOR = By.xpath("(.//*[@class=\"RG5Slk\"])");
 
     @Test(priority = 1, description = "Test 1: View Samsung S25 Product Details")
     public void testViewSamsungProductDetails() {
@@ -40,7 +34,7 @@ public class TC_002_ProductDetailsTest extends BaseTest {
         System.out.println(" Searched for: samsung s25 ultra");
 
         // Wait for results
-        BrowserUtils.waitForElementVisible(driver, RESULTS_LOCATOR);
+        BrowserUtils.waitForElementVisible(driver, ProductPage.RESULTS_LOCATOR);
         System.out.println(" Search results loaded");
 
         // IMPORTANT: Fetch product price from search results BEFORE clicking
@@ -81,7 +75,7 @@ public class TC_002_ProductDetailsTest extends BaseTest {
         System.out.println(" Searched for: apple 17");
 
         // Wait for results
-        BrowserUtils.waitForElementVisible(driver, RESULTS_LOCATOR);
+        BrowserUtils.waitForElementVisible(driver, ProductPage.RESULTS_LOCATOR);
         System.out.println(" Search results loaded");
 
         // IMPORTANT: Fetch product price from search results BEFORE clicking
@@ -121,7 +115,7 @@ public class TC_002_ProductDetailsTest extends BaseTest {
         System.out.println(" Searched for: oneplus nord");
 
         // Wait for results
-        BrowserUtils.waitForElementVisible(driver, RESULTS_LOCATOR);
+        BrowserUtils.waitForElementVisible(driver, ProductPage.RESULTS_LOCATOR);
         System.out.println(" Search results loaded");
 
         // IMPORTANT: Fetch product price from search results BEFORE clicking
@@ -161,7 +155,7 @@ public class TC_002_ProductDetailsTest extends BaseTest {
         System.out.println(" Searched for: hp i7 13th generation");
 
         // Wait for results
-        BrowserUtils.waitForElementVisible(driver, RESULTS_LOCATOR);
+        BrowserUtils.waitForElementVisible(driver, ProductPage.RESULTS_LOCATOR);
         System.out.println(" Search results loaded");
 
         // IMPORTANT: Fetch product price from search results BEFORE clicking

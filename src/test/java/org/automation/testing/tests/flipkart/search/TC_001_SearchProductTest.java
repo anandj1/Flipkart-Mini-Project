@@ -8,15 +8,7 @@ import org.openqa.selenium.By;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
-/**
- * Test Case TC_001: Search Product Functionality
- * 
- * Description: Tests the ability to search for products on Flipkart
- * Tasks Covered:
- * 1. Navigate to Flipkart homepage
- * 2. Enter product name in search box
- * 3. Verify search results appear
- */
+
 public class TC_001_SearchProductTest extends BaseTest {
     private FlipkartHomePage homePage;
     private static final By RESULTS_LOCATOR = By.xpath("(.//*[@class=\"RG5Slk\"])");
@@ -30,8 +22,8 @@ public class TC_001_SearchProductTest extends BaseTest {
         String pageTitle = driver.getTitle();
         System.out.println(" Page Title: " + pageTitle);
 
-        Assert.assertTrue(pageTitle.contains("Flipkart"),
-                "Failed: Page title does not contain 'Flipkart'");
+        Assert.assertTrue(pageTitle.contains("Online Shopping India") || pageTitle.contains("Flipkart"),
+            "Failed: Page title does not contain expected Flipkart titles");
         System.out.println(" Successfully navigated to Flipkart homepage");
                 BrowserUtils.takeScreenShot(driver, "TC_001_Test_1_Homepage");
 

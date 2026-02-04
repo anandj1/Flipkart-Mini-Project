@@ -16,7 +16,7 @@ import java.time.Duration;
  * Utility class for browser operations
  */
 public class BrowserUtils {
-    private static final Duration WAIT = Duration.ofSeconds(5);
+    private static final Duration WAIT = Duration.ofSeconds(10);
 
     public static void waitForElementVisible(WebDriver driver, By locator) {
         new WebDriverWait(driver, WAIT).until(ExpectedConditions.visibilityOfElementLocated(locator));

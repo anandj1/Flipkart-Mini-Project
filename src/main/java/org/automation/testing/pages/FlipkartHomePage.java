@@ -10,9 +10,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import java.time.Duration;
 
-/**
- * Page Object Model for Flipkart Home Page
- */
+
 public class FlipkartHomePage {
     private WebDriver driver;
     private static final Duration WAIT = Duration.ofSeconds(10);
