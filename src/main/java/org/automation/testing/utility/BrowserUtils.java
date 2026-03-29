@@ -12,9 +12,7 @@ import java.io.File;
 import java.io.IOException;
 import java.time.Duration;
 
-/**
- * Utility class for browser operations
- */
+
 public class BrowserUtils {
     private static final Duration WAIT = Duration.ofSeconds(10);
 
@@ -34,7 +32,6 @@ public class BrowserUtils {
     public static void takeScreenShot(WebDriver driver, String name) {
         TakesScreenshot ts = (TakesScreenshot) driver;
         try {
-            // Ensure screenshots directory exists
             File screenshotsDir = new File(System.getProperty("user.dir") + File.separator + "Screenshots");
             if (!screenshotsDir.exists()) {
                 screenshotsDir.mkdirs();

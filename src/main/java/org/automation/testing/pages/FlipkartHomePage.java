@@ -15,7 +15,7 @@ public class FlipkartHomePage {
     private WebDriver driver;
     private static final Duration WAIT = Duration.ofSeconds(10);
 
-    @FindBy(xpath = "//*[@name=\"q\"]")
+    @FindBy(name = "q")
     private WebElement searchBox;
 
     public FlipkartHomePage(WebDriver driver) {
@@ -24,7 +24,6 @@ public class FlipkartHomePage {
     }
 
     public void searchProduct(String productName) {
-        // Wait for search box to be visible and clickable before sending keys
         new WebDriverWait(driver, WAIT).until(ExpectedConditions.elementToBeClickable(By.xpath("//*[@name=\"q\"]")));
         searchBox.sendKeys(productName + Keys.ENTER);
     }

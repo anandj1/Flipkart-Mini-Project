@@ -5,45 +5,48 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="58e16efc-0a63-4868-bf6c-92b376c55c3a" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Flipkart-Mini-Project/.idea/compiler.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Flipkart-Mini-Project/.idea/encodings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Flipkart-Mini-Project/.idea/jarRepositories.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Flipkart-Mini-Project/.idea/misc.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Flipkart-Mini-Project/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Flipkart-Mini-Project/.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/DataDrivenAutomation.code-workspace" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/Screenshots/TC_001_Test_1_Homepage.jpeg" beforeDir="false" afterPath="$PROJECT_DIR$/Screenshots/TC_001_Test_1_Homepage.jpeg" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Screenshots/TC_001_Test_2_SearchResults.jpeg" beforeDir="false" afterPath="$PROJECT_DIR$/Screenshots/TC_001_Test_2_SearchResults.jpeg" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Screenshots/TC_001_Test_3_Apple.jpeg" beforeDir="false" afterPath="$PROJECT_DIR$/Screenshots/TC_001_Test_3_Apple.jpeg" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Screenshots/TC_001_Test_4_OnePlus.jpeg" beforeDir="false" afterPath="$PROJECT_DIR$/Screenshots/TC_001_Test_4_OnePlus.jpeg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Screenshots/TC_001_Test_5_HPLaptop.jpeg" beforeDir="false" afterPath="$PROJECT_DIR$/Screenshots/TC_001_Test_5_HPLaptop.jpeg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Screenshots/TC_001_Test_5_HPLaptop.jpeg" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/Screenshots/TC_002_Test_1_SamsungProductDetails.jpeg" beforeDir="false" afterPath="$PROJECT_DIR$/Screenshots/TC_002_Test_1_SamsungProductDetails.jpeg" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Screenshots/TC_002_Test_2_AppleProductDetails.jpeg" beforeDir="false" afterPath="$PROJECT_DIR$/Screenshots/TC_002_Test_2_AppleProductDetails.jpeg" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Screenshots/TC_002_Test_3_OnePlusProductDetails.jpeg" beforeDir="false" afterPath="$PROJECT_DIR$/Screenshots/TC_002_Test_3_OnePlusProductDetails.jpeg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Screenshots/TC_002_Test_4_HPLaptopProductDetails.jpeg" beforeDir="false" afterPath="$PROJECT_DIR$/Screenshots/TC_002_Test_4_HPLaptopProductDetails.jpeg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Screenshots/TC_003_CartValidation.jpeg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Screenshots/TC_002_Test_4_HPLaptopProductDetails.jpeg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Screenshots/TC_003_CartValidation.jpeg" beforeDir="false" afterPath="$PROJECT_DIR$/Screenshots/TC_003_CartValidation.jpeg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WORKFLOW_DIAGRAM.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/automation/testing/baseclass/BaseTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/automation/testing/baseclass/BaseTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/org/automation/testing/pages/FlipkartHomePage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/automation/testing/pages/FlipkartHomePage.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/org/automation/testing/pages/ProductPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/automation/testing/pages/ProductPage.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/org/automation/testing/pages/SearchResultsPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/automation/testing/pages/SearchResultsPage.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/org/automation/testing/utility/BrowserUtils.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/automation/testing/utility/BrowserUtils.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/automation/testing/utility/ConfigReader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/automation/testing/utility/ConfigReader.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/org/automation/testing/tests/flipkart/cart/TC_003_CartTotalValidationTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/org/automation/testing/tests/flipkart/cart/TC_003_CartTotalValidationTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/org/automation/testing/tests/flipkart/product/TC_002_ProductDetailsTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/org/automation/testing/tests/flipkart/product/TC_002_ProductDetailsTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/org/automation/testing/tests/flipkart/search/TC_001_SearchProductTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/org/automation/testing/tests/flipkart/search/TC_001_SearchProductTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/org/automation/testing/baseclass/BaseTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/org/automation/testing/baseclass/BaseTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/org/automation/testing/pages/FlipkartHomePage.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/org/automation/testing/pages/FlipkartHomePage.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/org/automation/testing/pages/ProductPage.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/org/automation/testing/pages/ProductPage.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/org/automation/testing/pages/SearchResultsPage.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/org/automation/testing/pages/SearchResultsPage.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/org/automation/testing/utility/BrowserUtils.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/org/automation/testing/utility/BrowserUtils.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/org/automation/testing/tests/flipkart/cart/TC_003_CartTotalValidationTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/org/automation/testing/tests/flipkart/cart/TC_003_CartTotalValidationTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/org/automation/testing/tests/flipkart/product/TC_002_ProductDetailsTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/org/automation/testing/tests/flipkart/product/TC_002_ProductDetailsTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/org/automation/testing/tests/flipkart/search/TC_001_SearchProductTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/org/automation/testing/tests/flipkart/search/TC_001_SearchProductTest.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/test-output/Flipkart Automation Test Suite/Flipkart Cart Validation Test.html" beforeDir="false" afterPath="$PROJECT_DIR$/test-output/Flipkart Automation Test Suite/Flipkart Cart Validation Test.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/test-output/Flipkart Automation Test Suite/Flipkart Cart Validation Test.xml" beforeDir="false" afterPath="$PROJECT_DIR$/test-output/Flipkart Automation Test Suite/Flipkart Cart Validation Test.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/test-output/Flipkart Automation Test Suite/Flipkart Product Details Test.html" beforeDir="false" afterPath="$PROJECT_DIR$/test-output/Flipkart Automation Test Suite/Flipkart Product Details Test.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/test-output/Flipkart Automation Test Suite/Flipkart Product Details Test.xml" beforeDir="false" afterPath="$PROJECT_DIR$/test-output/Flipkart Automation Test Suite/Flipkart Product Details Test.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/test-output/Flipkart Automation Test Suite/Flipkart Search Product Test.html" beforeDir="false" afterPath="$PROJECT_DIR$/test-output/Flipkart Automation Test Suite/Flipkart Search Product Test.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/test-output/Flipkart Automation Test Suite/Flipkart Search Product Test.xml" beforeDir="false" afterPath="$PROJECT_DIR$/test-output/Flipkart Automation Test Suite/Flipkart Search Product Test.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-output/Flipkart Automation Test Suite/testng-failed.xml" beforeDir="false" afterPath="$PROJECT_DIR$/test-output/Flipkart Automation Test Suite/testng-failed.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/test-output/emailable-report.html" beforeDir="false" afterPath="$PROJECT_DIR$/test-output/emailable-report.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/test-output/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/test-output/index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/test-output/junitreports/TEST-org.automation.testing.tests.flipkart.cart.TC_003_CartTotalValidationTest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/test-output/junitreports/TEST-org.automation.testing.tests.flipkart.cart.TC_003_CartTotalValidationTest.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/test-output/junitreports/TEST-org.automation.testing.tests.flipkart.product.TC_002_ProductDetailsTest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/test-output/junitreports/TEST-org.automation.testing.tests.flipkart.product.TC_002_ProductDetailsTest.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/test-output/junitreports/TEST-org.automation.testing.tests.flipkart.search.TC_001_SearchProductTest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/test-output/junitreports/TEST-org.automation.testing.tests.flipkart.search.TC_001_SearchProductTest.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/test-output/testng-failed.xml" beforeDir="false" afterPath="$PROJECT_DIR$/test-output/testng-failed.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/test-output/testng-results.xml" beforeDir="false" afterPath="$PROJECT_DIR$/test-output/testng-results.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -88,6 +91,7 @@
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;TestNG.C:/Users/2464324/OneDrive - Cognizant/Desktop/2464324_Anand_Sharma_Flipkart/Flipkart/testng.xml.executor&quot;: &quot;Run&quot;,
     &quot;TestNG.C:/Users/2464324/OneDrive - Cognizant/Desktop/Flipkart/testng.xml.executor&quot;: &quot;Run&quot;,
     &quot;TestNG.C:\\Users\\2464324\\OneDrive - Cognizant\\Desktop\\Flipkart\\testng.xml.executor&quot;: &quot;Run&quot;,
     &quot;TestNG.TC_001_AdminTest.adminTest.executor&quot;: &quot;Run&quot;,
@@ -97,6 +101,7 @@
     &quot;TestNG.TC_001_Validate_Login_Functionality.executor&quot;: &quot;Run&quot;,
     &quot;TestNG.TC_001_Validate_Login_Functionality.tc_001_Login_Functionality.executor&quot;: &quot;Run&quot;,
     &quot;TestNG.TC_001_Validate_Login_Functionality.test1.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.TC_002_ProductDetailsTest.executor&quot;: &quot;Run&quot;,
     &quot;TestNG.TC_002_Validate_Admin_Search.admin_Search.executor&quot;: &quot;Run&quot;,
     &quot;TestNG.TC_002_Validate_Admin_Search.executor&quot;: &quot;Run&quot;,
     &quot;TestNG.TC_003_CartTotalValidationTest.executor&quot;: &quot;Run&quot;,
@@ -104,12 +109,12 @@
     &quot;git-widget-placeholder&quot;: &quot;main1&quot;,
     &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/2464324/OneDrive - Cognizant/Desktop/Flipkart&quot;
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/2464324/OneDrive - Cognizant/Desktop/2464324_Anand_Sharma_Flipkart/Flipkart&quot;
   }
 }</component>
   <component name="RunManager">
     <configuration name="C:\Users\2464324\OneDrive - Cognizant\Desktop\Flipkart\testng.xml" type="TestNG">
-      <module name="DataDrivenAutomation" />
+      <module name="2464324-AnandSharma_Flipkart" />
       <shortenClasspath name="NONE" />
       <option name="SUITE_NAME" value="C:\Users\2464324\OneDrive - Cognizant\Desktop\Flipkart\testng.xml" />
       <option name="PACKAGE_NAME" value="" />
@@ -128,7 +133,7 @@
       </method>
     </configuration>
     <configuration name="TC_001_Validate_Login_Functionality11" type="TestNG" temporary="true" nameIsGenerated="true">
-      <module name="DataDrivenAutomation" />
+      <module name="2464324-AnandSharma_Flipkart" />
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="org.automation.testing.tests.*" />
@@ -145,7 +150,7 @@
       </method>
     </configuration>
     <configuration name="TC_001_Validate_Login_Functionality.test1" type="TestNG" temporary="true" nameIsGenerated="true">
-      <module name="DataDrivenAutomation" />
+      <module name="2464324-AnandSharma_Flipkart" />
       <shortenClasspath name="NONE" />
       <useClassPathOnly />
       <extension name="coverage">
@@ -173,7 +178,7 @@
       </method>
     </configuration>
     <configuration name="TC_002_Validate_Admin_Search" type="TestNG" temporary="true" nameIsGenerated="true">
-      <module name="DataDrivenAutomation" />
+      <module name="2464324-AnandSharma_Flipkart" />
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="org.automation.testing.tests.*" />
@@ -190,7 +195,7 @@
       </method>
     </configuration>
     <configuration name="TC_002_Validate_Admin_Search.adminTest" type="TestNG" temporary="true" nameIsGenerated="true">
-      <module name="DataDrivenAutomation" />
+      <module name="2464324-AnandSharma_Flipkart" />
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="org.automation.testing.tests.*" />
@@ -208,7 +213,7 @@
       </method>
     </configuration>
     <configuration name="TC_003_CartTotalValidationTest" type="TestNG" temporary="true" nameIsGenerated="true">
-      <module name="DataDrivenAutomation" />
+      <module name="2464324-AnandSharma_Flipkart" />
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="org.automation.testing.tests.flipkart.cart.*" />

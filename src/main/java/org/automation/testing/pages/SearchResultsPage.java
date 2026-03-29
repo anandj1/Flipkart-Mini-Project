@@ -17,7 +17,7 @@ public class SearchResultsPage {
 
     public void clickFirstProduct() {
         new WebDriverWait(driver, WAIT)
-                .until(ExpectedConditions.elementToBeClickable(By.xpath("(.//*[@class=\"RG5Slk\"])[1]"))).click();
+                .until(ExpectedConditions.elementToBeClickable(By.xpath("(.//div[@class=\"RG5Slk\"])[1]"))).click();
     }
 
 
@@ -25,7 +25,7 @@ public class SearchResultsPage {
         try {
             String priceText = new WebDriverWait(driver, WAIT)
                     .until(ExpectedConditions
-                            .visibilityOfElementLocated(By.xpath("(//*[@class=\"hZ3P6w DeU9vF\"])[1]")))
+                            .visibilityOfElementLocated(By.xpath("(//div[@class=\"hZ3P6w DeU9vF\"])[1]")))
                     .getText();
             String digits = priceText.replaceAll("[^0-9]", "");
             return digits.isEmpty() ? 0 : Integer.parseInt(digits);

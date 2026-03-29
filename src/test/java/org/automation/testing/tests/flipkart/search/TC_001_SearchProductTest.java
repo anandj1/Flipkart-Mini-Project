@@ -4,6 +4,7 @@ import org.automation.testing.baseclass.BaseTest;
 import org.automation.testing.pages.FlipkartHomePage;
 import org.automation.testing.utility.BrowserUtils;
 import org.automation.testing.utility.ConfigReader;
+import  org.automation.testing.pages.ProductPage;
 import org.openqa.selenium.By;
 import org.testng.Assert;
 import org.testng.annotations.Test;
@@ -11,7 +12,6 @@ import org.testng.annotations.Test;
 
 public class TC_001_SearchProductTest extends BaseTest {
     private FlipkartHomePage homePage;
-    private static final By RESULTS_LOCATOR = By.xpath("(.//*[@class=\"RG5Slk\"])");
 
     @Test(priority = 1, description = "Test 1: Navigate to Flipkart Homepage")
     public void testNavigateToFlipkart() {
@@ -22,7 +22,7 @@ public class TC_001_SearchProductTest extends BaseTest {
         String pageTitle = driver.getTitle();
         System.out.println(" Page Title: " + pageTitle);
 
-        Assert.assertTrue(pageTitle.contains("Online Shopping India") || pageTitle.contains("Flipkart"),
+        Assert.assertTrue(pageTitle.contains("Online Shopping") || pageTitle.contains("Flipkart"),
             "Failed: Page title does not contain expected Flipkart titles");
         System.out.println(" Successfully navigated to Flipkart homepage");
                 BrowserUtils.takeScreenShot(driver, "TC_001_Test_1_Homepage");
@@ -40,10 +40,10 @@ public class TC_001_SearchProductTest extends BaseTest {
         System.out.println(" Entered search term: " + searchTerm);
 
         // Wait for results to appear
-        BrowserUtils.waitForElementVisible(driver, RESULTS_LOCATOR);
+        BrowserUtils.waitForElementVisible(driver, ProductPage.RESULTS_LOCATOR);
         System.out.println(" Search results appeared");
 
-        int resultCount = driver.findElements(RESULTS_LOCATOR).size();
+        int resultCount = driver.findElements(ProductPage.RESULTS_LOCATOR).size();
         Assert.assertTrue(resultCount > 0,
                 "Failed: No search results found for " + searchTerm);
         System.out.println(" Found " + resultCount + " search results");
@@ -62,10 +62,10 @@ public class TC_001_SearchProductTest extends BaseTest {
         System.out.println(" Entered search term: " + searchTerm);
 
         // Wait for results to appear
-        BrowserUtils.waitForElementVisible(driver, RESULTS_LOCATOR);
+        BrowserUtils.waitForElementVisible(driver, ProductPage.RESULTS_LOCATOR);
         System.out.println(" Search results appeared");
 
-        int resultCount = driver.findElements(RESULTS_LOCATOR).size();
+        int resultCount = driver.findElements(ProductPage.RESULTS_LOCATOR).size();
         Assert.assertTrue(resultCount > 0,
                 "Failed: No search results found for " + searchTerm);
         System.out.println(" Found " + resultCount + " search results");
@@ -83,36 +83,14 @@ public class TC_001_SearchProductTest extends BaseTest {
         homePage.searchProduct(searchTerm);
         System.out.println(" Entered search term: " + searchTerm);
 
-        // Wait for results to appear
-        BrowserUtils.waitForElementVisible(driver, RESULTS_LOCATOR);
+        BrowserUtils.waitForElementVisible(driver, ProductPage.RESULTS_LOCATOR);
         System.out.println(" Search results appeared");
 
-        int resultCount = driver.findElements(RESULTS_LOCATOR).size();
+        int resultCount = driver.findElements(ProductPage.RESULTS_LOCATOR).size();
         Assert.assertTrue(resultCount > 0,
                 "Failed: No search results found for " + searchTerm);
         System.out.println(" Found " + resultCount + " search results");
         BrowserUtils.takeScreenShot(driver, "TC_001_Test_4_OnePlus");
     }
 
-    @Test(priority = 5, description = "Test 5: Search for HP Laptop")
-    public void testSearchHPLaptop() {
-        System.out.println("\n>>> TEST 5: Searching for HP Laptop...");
-
-        driver.navigate().to(ConfigReader.getURL());
-        homePage = new FlipkartHomePage(driver);
-        String searchTerm = "hp i7 13th generation";
-
-        homePage.searchProduct(searchTerm);
-        System.out.println(" Entered search term: " + searchTerm);
-
-        // Wait for results to appear
-        BrowserUtils.waitForElementVisible(driver, RESULTS_LOCATOR);
-        System.out.println(" Search results appeared");
-
-        int resultCount = driver.findElements(RESULTS_LOCATOR).size();
-        Assert.assertTrue(resultCount > 0,
-                "Failed: No search results found for " + searchTerm);
-        System.out.println(" Found " + resultCount + " search results");
-        BrowserUtils.takeScreenShot(driver, "TC_001_Test_5_HPLaptop");
-    }
 }

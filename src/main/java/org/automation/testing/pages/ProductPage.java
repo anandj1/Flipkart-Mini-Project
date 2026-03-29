@@ -12,16 +12,13 @@ import java.util.List;
 public class ProductPage {
     private WebDriver driver;
     private static final int DEFAULT_WAIT = 10;
-
-    // Locators
-    private static final By ADDITIONAL_PRICE_LOCATOR = By.xpath("//*[@class=\"Eexxx2\"]");
-    private static final By CART_TOTAL_LOCATOR = By.xpath("(//*[@class=\"oyozru\"])[2]//span");
+    private static final By CART_TOTAL_LOCATOR = By.xpath("(//*[@class=\"oyozru\"])[2]//span | //div[@class=\"css-1rynq56 r-op4f77 r-1vgyyaa r-adyw6z r-1rsjblm r-1vzi8xi\"]");
     private static final By ADD_TO_CART_BY = By.xpath("//*[@class=\"dSM5Ub ugg2XR IUmgrZ\"]");
     private static final By ADD_TO_CART_ALTERNATE = By.xpath("(//div[@class='css-175oi2r' and contains(@style, 'height:44px')]/div[1])[2]");
     private static final By HOMEPAGE_ALTERNATIVE_CLASS = By.xpath("//div[contains(@class,'uRvp6e')]");
-    private static final By PROTECT_PRICE_LOCATOR = By.xpath("(//div[contains(text(),'Protect')])");
-    private static final By CART_ICON = By.xpath("//img[@alt='Cart']");
-    public static final By RESULTS_LOCATOR = By.xpath("(.//*[@class=\"RG5Slk\"])");
+    private static final By PROTECT_PRICE_LOCATOR = By.xpath("//div[contains(text(),\"Protect Promise Fee\")]");
+    private static final By CART_ICON = By.xpath("//span[@class=\"v1zwn27\" and text()=\"Cart\"]");
+    public static final By RESULTS_LOCATOR = By.xpath("(.//div[@class=\"RG5Slk\"])");
 
     public ProductPage(WebDriver driver) {
         this.driver = driver;
@@ -46,21 +43,6 @@ public class ProductPage {
            
         }
     }
-
-    public int getAdditionalPrice() {
-        // Fast check: return 0 immediately if not found
-        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(0));
-        try {
-            List<WebElement> elements = driver.findElements(ADDITIONAL_PRICE_LOCATOR);
-            return elements.isEmpty() ? 0 : parsePrice(elements.get(0).getText());
-        } finally {
-            driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(DEFAULT_WAIT));
-        }
-    }
-
-    /**
-     * FIX: Handles Stale Element Exception by waiting for the element to refresh
-     */
     public int getCartFinalPrice() {
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(15));
         try {
@@ -89,13 +71,10 @@ public class ProductPage {
     }
 
     public int getProtectPrice() {
-        try {
+
             String text = driver.findElement(PROTECT_PRICE_LOCATOR).getText();
-            String numberOnly = text.replaceAll("\\D+", "");
+            String numberOnly = text.replaceAll("[^0-9]", "");
             return numberOnly.isEmpty() ? 0 : Integer.parseInt(numberOnly);
-        } catch (Exception e) {
-            return 0;
-        }
     }
 
     public void clickCartIcon() {
